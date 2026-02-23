@@ -1,0 +1,59 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+}
+
+.dark {
+  --bg: #0b1120;
+  --card: #0f172a;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --border: #1e293b;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply antialiased;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Manrope", "Segoe UI", Tahoma, sans-serif;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.card {
+  @apply rounded-xl border border-slate-200 bg-white shadow-sm transition dark:border-slate-800 dark:bg-slate-900/70;
+}
+
+.table-cell {
+  @apply px-4 py-3 text-sm text-slate-700 dark:text-slate-200;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-medium;
+}
+
+.smooth {
+  @apply transition duration-200 ease-in-out;
+}
+
+input,
+select,
+textarea {
+  @apply dark:border-slate-800 dark:bg-slate-950 dark:text-slate-100;
+}
